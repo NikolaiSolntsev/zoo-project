@@ -10,7 +10,8 @@
 10. `npx sequelize db:create` создаём базу данных
 11. `npx sequelize model:generate --name Street --attributes street_name:text,city_id:integer` создаём миграции и модели
 12. Зайти в миграции и изменить колонки если это необходимо (allowNull, unique, defaultValue).
-13. Также прописать связи в миграциях (references, onDelete).
+13. Также прописать связи в миграциях (references, onD
+    elete).
 14. Те изменения, которые мы внесли в миграции нужно перенести в модели (и поменять Sequelize на DataTypes).
 15. `npx sequelize db:migrate` Применяем миграции, чтобы создать таблицы
     1. `npx sequelize db:migrate:undo:all`\_Если нужно отменить все миграции
