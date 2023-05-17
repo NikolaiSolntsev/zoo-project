@@ -7,12 +7,17 @@ function AnimalChangeForm({ title, animal }) {
       <h2>изменение информации о {animal.name}</h2>
       <div>
         <form className="edit-form">
-          <input name="name" type="text" defaultValue={animal.name}/>
+          <input name="name" type="text" defaultValue={animal.name} />
           <input
             name="description"
             type="text"
-            defaultValue={animal.description}/>
+            defaultValue={animal.description}
+          />
+          <div className="image">
+            <img src={animal.image} alt={animal.name} className="img"></img>
+          </div>
           <input name="image" defaultValue={animal.image} />
+          <button className="edit-btn">сохранить</button>
         </form>
       </div>
     </Layout>

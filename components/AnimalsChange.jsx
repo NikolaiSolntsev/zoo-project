@@ -20,6 +20,7 @@ function AnimalsChange({ title, animals }) {
             placeholder="    что-то о питомце"
           />
           <input name="image" placeholder="    фото питомца" />
+          <button className='add-btn'>добавить</button>
         </form>
       </div>
     </Layout>
