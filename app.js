@@ -25,8 +25,19 @@ app.use(express.static(path.join(__dirname, 'public')));
 // app.use(getUser);
 // app.use(renderComponent);
 
-// подключаем роуты
+// подключаем роуты пользователя
 app.use('/', mainRoutes);
+app.use('/tarif');
+app.use('/animals');
+app.use('/aboutAnimal');
+
+//admin routes
+app.use('/logIn');
+app.use('/admin')
+app.use('/tarif/admin');
+app.use('/api/tarif');
+app.use('/animals/change/admin');
+app.use('api/animals/');
 
 app.listen(PORT, () => {
   console.log(`Сервер пашет на ${PORT}!`);

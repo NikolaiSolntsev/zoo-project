@@ -1,6 +1,6 @@
 const router = require('express').Router();
-const MainPageAdmin = require('./MainPageAdmin')
-const Page404 = require('./Page404');
+const MainPageAdmin = require('../../components/MainPageAdmin')
+const Page404 = require('../../components/Page404');
 // неправильно написан в адрес get
 // req.session должна быть 
 
