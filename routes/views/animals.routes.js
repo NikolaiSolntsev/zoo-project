@@ -1,10 +1,6 @@
-
 const animalRouter = require('express').Router();
-
 const AnimalsChange = require('../../components/AnimalsChange');
 const AnimalChangeForm = require('../../components/AnimalChangeForm');
-
-
 const { Animal } = require('../../db/models');
 
 
