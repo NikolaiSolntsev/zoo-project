@@ -1,13 +1,23 @@
 {
   "development": {
-    "use_env_variable": "DATABASE_URL"
+    "username": "postgres",
+    "password": "postgres",
+    "database": "database_development",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  },
+  "test": {
+    "username": "postgres",
+    "password": "postgres",
+    "database": "database_development",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
   },
   "production": {
-    "use_env_variable": "DATABASE_URL",
-    "dialectOptions": {
-      "ssl": {
-        "rejectUnauthorized": false
-      }
-    }
+    "username": "postgres",
+    "password": "postgres",
+    "database": "database_development",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
   }
 }
