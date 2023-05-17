@@ -1,9 +1,9 @@
-const { User } = require('../db/models');
+const { Admin } = require('../db/models');
 
 async function getUser(req, res, next) {
-  const { userId } = req.session;
+  const { adminId } = req.session;
 
-  res.locals.user = userId && (await User.findByPk(userId));
+  res.locals.admin = adminId && (await Admin.findByPk(adminId));
 
   next();
 }
