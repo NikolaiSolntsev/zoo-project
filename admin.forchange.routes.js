@@ -1,11 +1,12 @@
 const router = require('express').Router();
-const mainPageAdmin
+const MainPageAdmin = require('./MainPageAdmin')
+const Page404 = require('./Page404');
 // неправильно написан в адрес get
 // req.session должна быть 
 
 
 if (req.session.userId){
-    router.get('/change', (req, res) => {
+    router.get('/сhangePage', (req, res) => {
         res.renderComponent(mainPageAdmin);
     });
 } else {
