@@ -9,4 +9,12 @@ router.get('/', (req, res) => {
   }
 });
 
+// * очишаем куки можно посмотреть в консоли браузера Application
+router.get('/logout', (req, res) => {
+  req.session.destroy(() => {
+    res.clearCookie('user_sid');
+    res.redirect('/');
+  });
+});
+
 module.exports = router;
