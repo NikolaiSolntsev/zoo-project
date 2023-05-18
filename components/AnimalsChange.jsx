@@ -1,6 +1,6 @@
 const React = require('react');
 const Layout = require('./Layout');
-const Animal = require('./Animal');
+const AnimalItem = require('./AnimalItem');
 
 
 function AnimalsChange({ title, animals }) {
@@ -9,7 +9,7 @@ function AnimalsChange({ title, animals }) {
       <div>
         <div className="animalList">
           {animals.map((animal) => (
-            <Animal key={animal.id} />
+            <AnimalItem key={animal.id} />
           ))}
         </div>
         <form className="add-form" method='POST' action='/api/animals/'>
