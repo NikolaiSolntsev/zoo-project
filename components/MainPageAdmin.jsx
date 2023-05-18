@@ -1,5 +1,5 @@
 const React = require('react');
-const Layout = require('/Layout');
+const Layout = require('./Layout');
 // сделать правильные 
 
 module.exports = function MainPageAdmin({ title, user }) {

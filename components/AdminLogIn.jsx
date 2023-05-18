@@ -1,11 +1,11 @@
 const React = require('react');
-//добавить импорт лейаута, title
+const Layout = require('./Layout');
 
 module.exports = function AdminLogIn({ title }) {
+  console.log(title);
   return (
     <Layout title={title}>
       <div>
-        {/* //исправить экшн */}
         <form method="POST" action="/api/logIn" className="formLogIn">
           <label htmlFor="login">
             <input
@@ -26,7 +26,7 @@ module.exports = function AdminLogIn({ title }) {
           <button className="buttonLogIn" type="submit">
             Войти
           </button>
-          <h3 className="mistakeLogIn"></h3>
+          <h3 className="mistakeLogIn">  </h3>
         </form>
       </div>
     </Layout>
