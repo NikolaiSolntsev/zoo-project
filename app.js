@@ -28,23 +28,24 @@ app.use(renderComponent);
 
 // подключаем роуты пользователя
 app.use('/', mainRoutes);
-app.use('/tarif');
-app.use('/animals');
-app.use('/aboutAnimal');
-app.use('/page404');
+// app.use('/tarif');
+// app.use('/animals');
+// app.use('/aboutAnimal');
+// app.use('/page404');
 
 //admin routes
 const adminLogIn = require('./routes/views/adminLogIn.routes');
 const apiAdminLogIn = require('./routes/api/adminLogIn.routes');
-app.use('/logIn', adminLogIn);
+const adminMain = require('./routes/views/admin.Main.routes');
+app.use('/login', adminLogIn);
 app.use('/api/logIn', apiAdminLogIn)
-app.use('/admin', ) 
+app.use('/admin', adminMain) 
 
 // admin for change
-app.use('/tarif/admin');
-app.use('/api/tarif');
-app.use('/animals/change/admin');
-app.use('api/animals/');
+// app.use('/tarif/admin');
+// app.use('/api/tarif');
+// app.use('/animals/change/admin');
+// app.use('api/animals/');
 
 
 app.listen(PORT, () => {
