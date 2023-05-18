@@ -24,6 +24,8 @@ function Layout({ children, user }) {
           rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css"
         />
+        <script defer src="/js/adminLogInScript.js" />
+        <script defer src="/js/adminChangeTarif.js" />
       </head>
 
       <body>
