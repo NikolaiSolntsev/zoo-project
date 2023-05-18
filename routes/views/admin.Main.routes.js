@@ -4,7 +4,7 @@ const MainPageAdmin = require('../../components/MainPageAdmin');
 router.get('/', (req, res) => {
   try {
     if (req.session.userId) {
-      res.renderComponent(MainPageAdmin, { title: 'Админ Главная' });
+      res.send(res.renderComponent(MainPageAdmin, { title: 'Админ Главная' }));
     } else {
       res.redirect('/page404');
     }

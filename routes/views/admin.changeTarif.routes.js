@@ -1,5 +1,5 @@
 const router = require('express').Router();
-const ChangeTarif = require('./ChangeTarif');
+const ChangeTarif = require('../../components/ChangeTarif');
 // const Page404 = require('./Page404');
 
 router.get('/', (req, res) => {
@@ -14,3 +14,6 @@ router.get('/', (req, res) => {
     }
  
 });
+
+
+module.exports = router;

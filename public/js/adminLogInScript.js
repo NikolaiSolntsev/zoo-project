@@ -6,7 +6,7 @@ const mistakeLogIn = document.querySelector('.mistakeLogIn');
 if (formLogIn){
     formLogIn.addEventListener('submit', async (event) => {
         event.preventDefault();
-        if(event.target.classList.contains('buttonLogIn')){
+        if(event.target.classList.contains('formLogIn')){
             const {login, password} = event.target;
             const res = await fetch('/api/logIn', {
                 method: "POST",
@@ -18,10 +18,9 @@ if (formLogIn){
                     password: password.value,
                   }),
             });
-            const data = res.json();
+            const data = await res.json();
             if(data.message === 'admin'){
-                // перекинуть на страницу админа
-                window.location.href = '/';
+                window.location = '/';
             } else if(data.message === 'Неправильный логин'){
                 mistakeLogIn.innerHTML = data.message;
             } else if(data.message === 'Неправильный пароль'){

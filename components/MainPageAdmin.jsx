@@ -5,7 +5,7 @@ const Layout = require('./Layout');
 module.exports = function MainPageAdmin({ title, user }) {
   return (
     <Layout title={title}>
-      <h1>{`Привет! ${user.name}`}</h1>
+      <h1>{`Привет! ${user.login}`}</h1>
       <div>
         <a href="/tarif/admin"><p>Изменить тарифы</p></a>
         <a href="/animals/change/admin"><p>Изменить животных</p></a>
