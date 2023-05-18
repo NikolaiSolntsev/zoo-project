@@ -6,28 +6,34 @@ module.exports = function AdminLogIn({ title }) {
   return (
     <Layout title={title}>
       <div>
-        <form method="POST" action="/api/logIn" className="formLogIn">
-          <label htmlFor="login">
+        <form
+          method="POST"
+          action="/api/logIn"
+          className="formLogIn"
+          id="login-form">
+          <div className="mb-3 col-sm-5 col-form-label">
             <input
               name="login"
               placeholder="Введите login"
               id="login"
               required
+              className="form-control"
+              aria-describedby="emailHelp"
             />
-          </label>
-          <label htmlFor="password">
+          </div>
+          <div className="mb-3 col-sm-5">
             <input
               name="password"
               placeholder="Введите password"
               id="password"
-              type="password"
               required
+              className="form-control"
             />
-          </label>
-          <button className="buttonLogIn" type="submit">
+          </div>
+          <button className="buttonLogIn btn btn-primary" type="submit">
             Войти
           </button>
-          <h3 className="mistakeLogIn">  </h3>
+          <h3 className="mistakeLogIn"> </h3>
         </form>
       </div>
     </Layout>
