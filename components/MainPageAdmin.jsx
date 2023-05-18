@@ -7,8 +7,8 @@ module.exports = function MainPageAdmin({ title, user }) {
     <Layout title={title}>
       <h1>{`Привет! ${user.name}`}</h1>
       <div>
-        <a href="/admin/сhangePage/changeTarif"><p>Изменить тарифы</p></a>
-        <a href="/admin/сhangePage/changeAnimals"><p>Изменить животных</p></a>
+        <a href="/tarif/admin"><p>Изменить тарифы</p></a>
+        <a href="/animals/change/admin"><p>Изменить животных</p></a>
       </div>
     </Layout>
   );
