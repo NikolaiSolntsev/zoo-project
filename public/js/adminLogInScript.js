@@ -8,7 +8,7 @@ if (formLogIn){
         event.preventDefault();
         if(event.target.classList.contains('buttonLogIn')){
             const {login, password} = event.target;
-            const res = await fetch('/admin/enter', {
+            const res = await fetch('/api/logIn', {
                 method: "POST",
                 headers: {
                     'Content-Type': 'application/json',

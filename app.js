@@ -30,14 +30,19 @@ app.use('/', mainRoutes);
 app.use('/tarif');
 app.use('/animals');
 app.use('/aboutAnimal');
+app.use('/page404');
 
+const adminLogIn = require('./routes/views/adminLogIn.routes');
+const apiAdminLogIn = require('./routes/api/adminLogIn.routes');
 //admin routes
-app.use('/logIn');
-app.use('/admin')
+app.use('/logIn', adminLogIn);
+app.use('/api/logIn', apiAdminLogIn)
+app.use('/admin', ) // admin for change
 app.use('/tarif/admin');
 app.use('/api/tarif');
 app.use('/animals/change/admin');
 app.use('api/animals/');
+
 
 app.listen(PORT, () => {
   console.log(`Сервер пашет на ${PORT}!`);
