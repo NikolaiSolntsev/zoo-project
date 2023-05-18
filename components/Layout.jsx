@@ -1,7 +1,7 @@
 const React = require('react');
 const Navigation = require('./Navigation');
 
-function Layout({ children, mainPage }) {
+function Layout({ children, mainPage, user }) {
   return (
     <html lang="ru">
       <head>
@@ -29,7 +29,7 @@ function Layout({ children, mainPage }) {
 
       <body>
         <header>
-          <Navigation mainPage={mainPage} />
+          <Navigation user={user} />
         </header>
         <div className="container">{children}</div>
       </body>

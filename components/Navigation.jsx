@@ -1,6 +1,6 @@
 const React = require('react');
 
-function Navigation({ mainPage }) {
+function Navigation({ mainPage, user }) {
   return (
     <ul className="nav justify-content-end">
       {mainPage ? (
