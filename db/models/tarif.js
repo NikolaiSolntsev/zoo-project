@@ -8,7 +8,7 @@ module.exports = (sequelize, DataTypes) => {
   }
   Tarif.init(
     {
-      tarif_description: {
+      tarifDescription: {
         allowNull: false,
         type: DataTypes.TEXT,
       },
