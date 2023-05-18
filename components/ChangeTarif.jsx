@@ -2,33 +2,41 @@ const React = require('react');
 const Layout = require('./Layout');
 // может все таки return
 
-module.exports = function ChangeTarif({ title, tarifes }) {
+module.exports = function ChangeTarif({ title, tarifes=[], user }) {
   return (
-    <Layout title={title}>
+    <Layout title={title} user={user}>
       <div className='changeTarifGeneral'>
         {tarifes.map((tarif) => (
-          <div>
-            <h2>{tarif}</h2>
-            <form className={`formChangeTarif${tarif.id} formChangeTarif`} data-id={`${tarif.id}`}>
+          <div key={tarif.id}>
+            <h3 className={`tarifDescription${tarif.id}`}>{tarif.tarifDescription}</h3>
+            <form method="PUT" action='/api/admin/tarifs'className={`formChangeTarif${tarif.id} formChangeTarif`} data-id={`${tarif.id}`}>
+              {/* <p>Описание тарифа:</p>
+              <p className={`tarifDescription${tarif.id}`}>
+                {`${tarif.tarifDescription}`}
+              </p> */}
               <label htmlFor="description">
-                Изменить описание тарифа:
+                Изменить описание тарифа:  
                 <input
                   type="text"
-                  name="description"
+                  name="tarifDescription"
                   id="description"
-                  value={tarif.tarif_description}
+                  value={tarif.tarifDescription}
                 />
               </label>
+              <h3>Цена тарифа: </h3>
+              <p className={`price${tarif.id}`}>
+                {`${tarif.price}`}
+              </p>
               <label htmlFor="price">
-                Изменить цену тарифа:
+                Изменить цену тарифа:  
                 <input
-                  type="number"
+                  type="text"
                   name="price"
                   id="price"
                   value={tarif.price}
                 />
               </label>
-              <button className={`changeTarif${tarif.id}`} type="submit">
+              <button className={`changeTarif${tarif.id}`} type="submit" data-id={`${tarif.id}`}>
                 Изменить
               </button>
             </form>

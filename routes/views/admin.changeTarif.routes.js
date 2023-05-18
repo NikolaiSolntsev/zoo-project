@@ -1,11 +1,13 @@
 const router = require('express').Router();
 const ChangeTarif = require('../../components/ChangeTarif');
+const { Tarif } = require('../../db/models');
 // const Page404 = require('./Page404');
 
-router.get('/', (req, res) => {
+router.get('/', async (req, res) => {
   try {
     if (req.session.userId) {
-      res.renderComponent(ChangeTarif);
+      const tarifes = await Tarif.findAll({ raw: true });
+      res.send(res.renderComponent(ChangeTarif, {title: 'Tarifes', tarifes}));
     } else {
       res.redirect('/page404');
     }
