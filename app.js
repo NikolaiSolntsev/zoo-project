@@ -1,10 +1,11 @@
 require('@babel/register');
 
-require('dotenv').config();
+
 
 const express = require('express');
 const session = require('express-session');
 const path = require('path');
+require('dotenv').config();
 
 const sessionConfig = require('./config/session');
 
@@ -25,8 +26,24 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.use(getUser);
 app.use(renderComponent);
 
-// подключаем роуты
+// подключаем роуты пользователя
 app.use('/', mainRoutes);
+app.use('/tarif');
+app.use('/animals');
+app.use('/aboutAnimal');
+app.use('/page404');
+
+const adminLogIn = require('./routes/views/adminLogIn.routes');
+const apiAdminLogIn = require('./routes/api/adminLogIn.routes');
+//admin routes
+app.use('/logIn', adminLogIn);
+app.use('/api/logIn', apiAdminLogIn)
+app.use('/admin', ) // admin for change
+app.use('/tarif/admin');
+app.use('/api/tarif');
+app.use('/animals/change/admin');
+app.use('api/animals/');
+
 
 app.listen(PORT, () => {
   console.log(`Сервер пашет на ${PORT}!`);
