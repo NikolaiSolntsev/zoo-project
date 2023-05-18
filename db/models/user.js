@@ -1,12 +1,12 @@
 const { Model } = require('sequelize');
 
 module.exports = (sequelize, DataTypes) => {
-  class Admin extends Model {
+  class User extends Model {
     static associate(models) {
       // define association here
     }
   }
-  Admin.init(
+  User.init(
     {
       login: {
         allowNull: false,
@@ -19,8 +19,8 @@ module.exports = (sequelize, DataTypes) => {
     },
     {
       sequelize,
-      modelName: 'Admin',
+      modelName: 'User',
     }
   );
-  return Admin;
+  return User;
 };
