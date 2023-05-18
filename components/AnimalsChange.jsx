@@ -3,13 +3,13 @@ const Layout = require('./Layout');
 const AnimalItem = require('./AnimalItem');
 
 
-function AnimalsChange({ title, animals }) {
+module.exports = function AnimalsChange({ title, animals }) {
   return (
     <Layout title={title}>
       <div>
         <div className="animalList">
           {animals.map((animal) => (
-            <AnimalItem key={animal.id} />
+            <AnimalItem key={animal.id} animal={animal}/>
           ))}
         </div>
         <form className="add-form" method='POST' action='/api/animals/'>
@@ -27,4 +27,4 @@ function AnimalsChange({ title, animals }) {
   );
 }
 
-module.exports = AnimalsChange;
+

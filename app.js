@@ -13,6 +13,7 @@ const renderComponent = require('./middlewares/renderComponent');
 const getUser = require('./middlewares/getUser');
 
 const mainRoutes = require('./routes/views/main.routes');
+const animalRouter = require('./routes/views/animals.routes');
 
 const app = express();
 
@@ -29,7 +30,7 @@ app.use(renderComponent);
 // подключаем роуты пользователя
 app.use('/', mainRoutes);
 // app.use('/tarif');
-// app.use('/animals');
+app.use('/animals', animalRouter);
 // app.use('/aboutAnimal');
 // app.use('/page404');
 
