@@ -1,4 +1,5 @@
 const React = require('react');
+const Layout = require
 
 module.exports = function Page404({title}){
     return(
