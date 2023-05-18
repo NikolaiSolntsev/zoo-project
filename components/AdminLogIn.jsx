@@ -6,7 +6,7 @@ module.exports = function AdminLogIn({ title }) {
     <Layout title={title}>
       <div>
         {/* //исправить экшн */}
-        <form method="POST" action="/admin/api" className="formLogIn">
+        <form method="POST" action="/api/logIn" className="formLogIn">
           <label htmlFor="login">
             <input
               name="login"

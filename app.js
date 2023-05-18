@@ -33,12 +33,14 @@ app.use('/animals');
 app.use('/aboutAnimal');
 app.use('/page404');
 
+//admin routes
 const adminLogIn = require('./routes/views/adminLogIn.routes');
 const apiAdminLogIn = require('./routes/api/adminLogIn.routes');
-//admin routes
 app.use('/logIn', adminLogIn);
 app.use('/api/logIn', apiAdminLogIn)
-app.use('/admin', ) // admin for change
+app.use('/admin', ) 
+
+// admin for change
 app.use('/tarif/admin');
 app.use('/api/tarif');
 app.use('/animals/change/admin');
