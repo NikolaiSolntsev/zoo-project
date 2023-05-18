@@ -4,12 +4,13 @@ const { Tarif } = require('../../db/models');
 
 router.put('/:idTarif', async (req, res) => {
   try {
-    const { tarif_description, price } = req.body;
+    const { tarifDescription, price } = req.body;
     const { idTarif } = req.params;
     // правильно написано?????
     const currTarif = await Tarif.findOne({where: {id: idTarif}});
+    console.log(currTarif);
     if(currTarif){
-        currTarif.tarif_description = tarif_description;
+        currTarif.tarifDescription = tarifDescription;
         currTarif.price = price;
         //// правильно написано?????
         currTarif.save();
@@ -21,3 +22,5 @@ router.put('/:idTarif', async (req, res) => {
     res.json({ message: error.message });
   }
 });
+
+module.exports = router;
