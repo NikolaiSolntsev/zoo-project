@@ -1,10 +1,10 @@
 const React = require('react');
 const Layout = require('./Layout');
 
-module.exports = function MainPage({ mainPage }) {
+module.exports = function MainPage({ user }) {
   return (
-    <Layout mainPage={mainPage}>
-      <div> main page</div>
+    <Layout user={user}>
+      <div> main pag</div>
     </Layout>
   );
 };
