@@ -1,7 +1,7 @@
 const React = require('react');
 const Navigation = require('./Navigation');
 
-function Layout({ children, mainPage, user }) {
+function Layout({ children, user }) {
   return (
     <html lang="ru">
       <head>
