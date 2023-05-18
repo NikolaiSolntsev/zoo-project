@@ -8,7 +8,7 @@ module.exports = {
         primaryKey: true,
         type: Sequelize.INTEGER,
       },
-      tarif_description: {
+      tarifDescription: {
         allowNull: false,
         type: Sequelize.TEXT,
       },
