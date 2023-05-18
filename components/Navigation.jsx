@@ -23,6 +23,11 @@ function Navigation({ user }) {
               Изменение тарифов
             </a>
           </li>
+          <li className="nav-item">
+            <a className="nav-link" href="/login/logout">
+              Выйти
+            </a>
+          </li>
         </>
       ) : (
         <>
@@ -39,6 +44,11 @@ function Navigation({ user }) {
           <li className="nav-item">
             <a className="nav-link" href="/tarifs">
               Тарифы
+            </a>
+          </li>
+          <li className="nav-item">
+            <a className="nav-link" href="/login">
+              Вoйти
             </a>
           </li>
         </>
