@@ -1,9 +1,12 @@
 const router = require('express').Router();
-// исправить импорт 
 const AdminLogIn = require('../../components/AdminLogIn');
 
 router.get('/', (req, res) => {
-    res.send(res.renderComponent(AdminLogIn,{ title: 'Admin Page'}));
+  try {
+    res.send(res.renderComponent(AdminLogIn, { title: 'Admin Page' }));
+  } catch (error) {
+    res.json({ message: error.message });
+  }
 });
 
 module.exports = router;

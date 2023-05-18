@@ -1,7 +1,7 @@
 const router = require('express').Router();
-// это нужно удалить будет 
+// это нужно удалить будет
 // const renderComponent = require('./middlewares/renderComponent');
-// исправить импорт 
+// исправить импорт
 const AdminLogIn = require('../../components/AdminLogIn');
 
 // импорт модули User
@@ -9,7 +9,11 @@ const AdminLogIn = require('../../components/AdminLogIn');
 // обязательно в индексе прописать router.use('/admin', adminRoutes)
 
 router.get('/', (req, res) => {
-    res.renderComponent(AdminLogIn,{ title: 'Admin Page'});
+  try {
+    res.renderComponent(AdminLogIn, { title: 'Admin Page' });
+  } catch (error) {
+    res.json({ message: error.message });
+  }
 });
 
 module.exports = router;

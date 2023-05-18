@@ -26,12 +26,13 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.use(getUser);
 app.use(renderComponent);
 
+const Page404 = require('./routes/views/page404.routes');
 // подключаем роуты пользователя
 app.use('/', mainRoutes);
 // app.use('/tarif');
 // app.use('/animals');
 // app.use('/aboutAnimal');
-// app.use('/page404');
+app.use('/page404', Page404);
 
 //admin routes
 const adminLogIn = require('./routes/views/adminLogIn.routes');
@@ -41,8 +42,10 @@ app.use('/login', adminLogIn);
 app.use('/api/logIn', apiAdminLogIn)
 app.use('/admin', adminMain) 
 
-// admin for change
-// app.use('/tarif/admin');
+const changeTarifs = require('./routes/views/admin.changeTarif.routes');
+const apiChangeTarifs = require('./routes/api/admin.changeTarif.routes');
+
+app.use('/admin/tarifs', changeTarifs);
 // app.use('/api/tarif');
 // app.use('/animals/change/admin');
 // app.use('api/animals/');
