@@ -20,6 +20,7 @@ module.exports = function AdminLogIn({ title }) {
               name="password"
               placeholder="Введите password"
               id="password"
+              type="password"
               required
             />
           </label>

@@ -45,8 +45,8 @@ app.use('/admin', adminMain)
 const changeTarifs = require('./routes/views/admin.changeTarif.routes');
 const apiChangeTarifs = require('./routes/api/admin.changeTarif.routes');
 
-app.use('/admin/tarifs', changeTarifs);
-// app.use('/api/tarif');
+app.use('/tarif/change', changeTarifs);
+app.use('/api/admin/tarifs/', apiChangeTarifs);
 // app.use('/animals/change/admin');
 // app.use('api/animals/');
 
