@@ -1,7 +1,7 @@
 require('@babel/register');
 
 
-
+const fileUpload = require('express-fileupload');
 const express = require('express');
 const session = require('express-session');
 const path = require('path');
@@ -12,8 +12,10 @@ const sessionConfig = require('./config/session');
 const renderComponent = require('./middlewares/renderComponent');
 const getUser = require('./middlewares/getUser');
 
+
 const mainRoutes = require('./routes/views/main.routes');
 const animalRouter = require('./routes/views/animals.routes');
+const animalApiRouter = require('./routes/api/animalsApi.routes');
 
 const app = express();
 
@@ -21,9 +23,11 @@ const PORT = process.env.PORT ?? 3000;
 
 // настраиваем сервер с помощью плагинов (миддлварок)
 app.use(session(sessionConfig));
+app.use(fileUpload());
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 app.use(express.static(path.join(__dirname, 'public')));
+
 app.use(getUser);
 app.use(renderComponent);
 
@@ -31,6 +35,7 @@ app.use(renderComponent);
 app.use('/', mainRoutes);
 // app.use('/tarif');
 app.use('/animals', animalRouter);
+app.use('/api/animals', animalApiRouter);
 // app.use('/aboutAnimal');
 // app.use('/page404');
 
