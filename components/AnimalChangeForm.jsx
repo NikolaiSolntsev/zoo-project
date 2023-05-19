@@ -4,7 +4,7 @@ const Layout = require('./Layout');
 function AnimalChangeForm({ title, animal }) {
   return (
     <Layout title={title}>
-      <h2>изменение информации о {animal.name}</h2>
+      <h2>изменение информации о питомце {animal.name}</h2>
       <div>
         <form className="edit-form">
           <input name="name" type="text" defaultValue={animal.name} />

@@ -45,6 +45,7 @@ function Layout({ children, user, main }) {
         )}
         <div className="container">{children}</div>
       </body>
+      <script src="/js/animalEditAddDel.js" defer/>
     </html>
   );
 }
