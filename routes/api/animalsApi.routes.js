@@ -43,7 +43,7 @@ console.log(animal);
 // удаление
 animalApiRouter.delete('/:id', async (req, res)=>{
     try {
-        const delAnimal = await Animal.destroy({where: {id:req.params.id, user_id: req.session.userId}});
+        const delAnimal = await Animal.destroy({where: {id:req.params.id}});
         if (delAnimal){
             res.status(200).json({message:'ок'})
         } else {res.status(400).json({message:'не выполнено, попробуйте позже'})}
