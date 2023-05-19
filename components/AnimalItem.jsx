@@ -1,9 +1,9 @@
 const React = require('react');
 
 function AnimalItem({ animal, foto }) {
-  console.log(animal, 3333333333333);
+  
   return (
-    <div
+    <div className='animalContainer'
       data-id={animal.id}
       style={{ display: 'flex', flexDirection: 'column', width: '18rem', alignItems:'center'}}
     >

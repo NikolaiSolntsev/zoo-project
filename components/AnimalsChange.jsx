@@ -18,7 +18,7 @@ module.exports = function AnimalsChange({ title, animals }) {
           <label>выбери фото</label><input name="image" type='file' />
           <button className='add-btn'  >добавить</button>
         </form></div>
-        <div className="animalList">
+        <div className="animalList" id='animalList'>
           {animals.map((animal) => (
             <AnimalItem key={animal.id} animal={animal}/>
           ))}
