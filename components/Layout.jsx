@@ -28,6 +28,7 @@ function Layout({ children, user, main }) {
         <link rel="stylesheet" href="/css/style.css" />
         <script defer src="/js/adminLogInScript.js" />
         <script defer src="/js/adminChangeTarif.js" />
+        <script defer src="/js/changeAnimalFotosScript.js" />
       </head>
 
       <body>
