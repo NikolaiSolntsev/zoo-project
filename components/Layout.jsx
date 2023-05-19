@@ -33,7 +33,9 @@ function Layout({ children, user, main }) {
 
       <body>
         <header>
-          <Navigation user={user} />
+          <div className="nav-container">
+            <Navigation user={user} />
+          </div>
         </header>
         {main ? (
           <div className="video-div">
@@ -46,6 +48,7 @@ function Layout({ children, user, main }) {
         )}
         <div className="container">{children}</div>
       </body>
+      <script src="/js/animalEditAddDel.js" defer/>
     </html>
   );
 }
