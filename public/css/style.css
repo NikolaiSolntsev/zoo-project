@@ -52,3 +52,118 @@ body {
 .input-div {
   margin: 0 auto;
 }
+
+.animals-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.animalContainer {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border: 2px rgb(26, 237, 14);
+  border-radius: 20px;
+  box-shadow: 2px 2px 30px rgb(36, 234, 22);
+}
+.animalList {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.add-form {
+  border-radius: 10px;
+  border: gray solid 0px;
+  opacity: 0.5; /*Элемент полностью прозрачный (невидимый)*/
+  transition: 0.05s; /*Скорость перехода состояния элемента*/
+  animation: show 3s 1; /* Указываем название анимации, её время и количество повторов*/
+  animation-fill-mode: forwards; /* Чтобы элемент оставался в конечном состоянии анимации */
+  animation-delay: 0; /* Задержка перед началом */
+}
+.input-add {
+}
+.fotoArea {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.name {
+  width: 100%;
+  font-size: xx-large;
+  color: gray;
+  border: none;
+  box-shadow: 0px 6px 20px 2px rgb(142, 121, 108);
+  border-radius: 20px;
+}
+.image {
+  width: 300px;
+  height: 300px;
+  display: inline-block;
+  overflow: hidden;
+}
+.fotoArea {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+.foto {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: inherit;
+}
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+img:hover {
+  transform: scale(1.2);
+}
+@keyframes show {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.description {
+  width: 100%;
+  font-size: x-large;
+  border: 2px solid black;
+  box-shadow: 2px 2px 20px 2px;
+  padding-left: -10px;
+  padding-right: -10px;
+  /*overflow-y: auto; /*появляется полоса прокрутки по Y если текст бельше дива*/
+  overflow: hidden;
+}
+.description:hover {
+  overflow-y: auto;
+}
+
+.delete-btn {
+  font-size: large;
+  border: 2px solid black;
+  box-shadow: 0px 6px 20px 2px red;
+  opacity: 0.5; /*Элемент полностью прозрачный (невидимый)*/
+  transition: 0.05s; /*Скорость перехода состояния элемента*/
+  animation: show 3s 1; /* Указываем название анимации, её время и количество повторов*/
+  animation-fill-mode: forwards; /* Чтобы элемент оставался в конечном состоянии анимации */
+  animation-delay: 0; /* Задержка перед началом */
+}
+.edit-btn {
+  font-size: large;
+  border: 2px solid black;
+  box-shadow: 0px 6px 20px 2px yellow;
+  opacity: 0.5; /*Элемент полностью прозрачный (невидимый)*/
+  transition: 0.05s; /*Скорость перехода состояния элемента*/
+  animation: show 3s 1; /* Указываем название анимации, её время и количество повторов*/
+  animation-fill-mode: forwards; /* Чтобы элемент оставался в конечном состоянии анимации */
+  animation-delay: 0; /* Задержка перед началом */
+}
