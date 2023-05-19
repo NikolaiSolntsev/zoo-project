@@ -2,8 +2,8 @@ const addedForm = document.querySelector('.add-form');
 const animalList= document.querySelector('.animalList');
 
 // const Form = document.querySelector('.edit-form');
-
-addedForm.addEventListener('submit', async (event)=>{
+if (addedForm) {
+  addedForm.addEventListener('submit', async (event)=>{
     event.preventDefault();
     
     const addForm = event.target;
@@ -39,8 +39,9 @@ addedForm.addEventListener('submit', async (event)=>{
       console.log(result);
     }
   });
+}
 
-  //удаление 
+// удаление 
   
 
 
