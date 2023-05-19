@@ -4,11 +4,13 @@
   background-color: black;
   overflow: hidden;
   position: relative;
+  border-radius: 0px 0% 60% 30%;
   /* z-index: -1; */
 }
 
 .video_media {
   width: 100%;
+  border-bottom: 20%;
 }
 
 body {
