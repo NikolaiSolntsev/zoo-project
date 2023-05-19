@@ -5,13 +5,13 @@ module.exports = function AdminLogIn({ title }) {
   console.log(title);
   return (
     <Layout title={title}>
-      <div>
+      <div className="form-container">
         <form
           method="POST"
           action="/api/logIn"
           className="formLogIn"
           id="login-form">
-          <div className="mb-3 col-sm-5 col-form-label">
+          <div className="mb-3 col-sm-5 col-form-label input-div">
             <input
               name="login"
               placeholder="Введите login"
@@ -21,7 +21,7 @@ module.exports = function AdminLogIn({ title }) {
               aria-describedby="emailHelp"
             />
           </div>
-          <div className="mb-3 col-sm-5">
+          <div className="mb-3 col-sm-5 col-form-label input-div">
             <input
               name="password"
               placeholder="Введите password"
