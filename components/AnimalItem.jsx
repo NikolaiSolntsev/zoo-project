@@ -1,5 +1,6 @@
 const React = require('react');
 
+
 function AnimalItem({ animal, foto, user }) {
   return (
     <div className="animalContainer" data-id={animal.id}>

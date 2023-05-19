@@ -1,9 +1,8 @@
 const addedForm = document.querySelector('.add-form');
-const animalList= document.querySelector('.animalList');
-
+const animalList= document.getElementById('animalList');
 // const Form = document.querySelector('.edit-form');
-
-addedForm.addEventListener('submit', async (event)=>{
+if (addedForm) {
+  addedForm.addEventListener('submit', async (event)=>{
     event.preventDefault();
     
     const addForm = event.target;
@@ -39,10 +38,24 @@ addedForm.addEventListener('submit', async (event)=>{
       console.log(result);
     }
   });
+}
 
-  //удаление 
+// удаление 
   
-
+  animalList.addEventListener('click', async (event) => {
+  if (event.target.classList.contains('delete-btn')) {
+    
+    const button = event.target;
+    const animalDiv = button.closest('.animalContainer');
+    const animalId = animalDiv.dataset.id;
+    const response = await fetch(`/api/animals/${animalId}`, { method: 'DELETE' });
+    animalDiv.remove();
+    const result = await response.json();
+    if (result.success) {
+      console.log(result);
+    }
+  
+  }})
 
 
 

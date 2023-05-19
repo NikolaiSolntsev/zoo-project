@@ -20,6 +20,7 @@ module.exports = function AnimalsChange({ title, animals, user }) {
           </form>
         </div>
         <div className="animalList">
+
           {animals.map((animal) => (
             <AnimalItem key={animal.id} animal={animal} user={user} />
           ))}

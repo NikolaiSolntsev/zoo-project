@@ -1,6 +1,7 @@
 const React = require('react');
 
 const Layout = require('./Layout');
+const AnimalPhoto = require('./AnimalPhoto');
 
 module.exports = function AnimalPage ({animal}) {
     return(
@@ -13,8 +14,9 @@ module.exports = function AnimalPage ({animal}) {
             </form>
             {/* action={`api/aboutAnimal/${animal[0].id}`} */}
             <p>{animal[0].description}</p>
-            <div>
-                {animal.map((el) =>  <img src={`${el['Fotos.image']}`} />)}
+            <div className='addedFotos'>
+                {animal.map((el) =>  <AnimalPhoto el={el} key={el.id} />)}
+
             </div>
             </div>
         </Layout>
