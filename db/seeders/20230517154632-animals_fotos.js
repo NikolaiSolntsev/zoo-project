@@ -25,7 +25,7 @@ module.exports = {
           Fotos: [
             {
               image:
-                'https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Siberischer_tiger_de_edit02.jpg/280px-Siberischer_tiger_de_edit02.jpg',
+              'https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Siberischer_tiger_de_edit02.jpg/280px-Siberischer_tiger_de_edit02.jpg',
             },
           ],
         },
@@ -35,11 +35,11 @@ module.exports = {
           Fotos: [
             {
               image:
-                'https://elementy.ru/images/kartinka_dnya/choeropsis_liberiensis_1.jpg',
+              'https://elementy.ru/images/kartinka_dnya/choeropsis_liberiensis_1.jpg',
             },
             {
               image:
-                'https://arcticpost.ru/upload/iblock/53f/1n598c6dzhr63un7pc1uapvfxovmr3wt.jpg',
+              'https://arcticpost.ru/upload/iblock/53f/1n598c6dzhr63un7pc1uapvfxovmr3wt.jpg',
             },
           ],
         },

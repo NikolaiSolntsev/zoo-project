@@ -22,7 +22,7 @@ module.exports = function AdminLogIn({ title }) {
             />
           </div>
           <div className="mb-3 col-sm-5 col-form-label input-div">
-            <input
+            <input type='password'
               name="password"
               placeholder="Введите password"
               id="password"
