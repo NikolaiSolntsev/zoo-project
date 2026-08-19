@@ -31,7 +31,7 @@ module.exports = function AdminLogIn({ title }) {
             />
           </div>
           <button className="buttonLogIn btn btn-primary" type="submit">
-            Войти
+            Login
           </button>
           <h3 className="mistakeLogIn"> </h3>
         </form>
